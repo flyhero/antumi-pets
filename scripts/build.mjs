@@ -7,7 +7,8 @@ const root = fileURLToPath(new URL('../', import.meta.url))
 const { version } = JSON.parse(await readFile(`${root}package.json`, 'utf8'))
 const metadata = {
   moss: { name: { zh: 'MOSS · 毛毡', en: 'MOSS · Felt' }, description: { zh: '柔软、安静的薄荷绿小伙伴', en: 'A soft, quiet mint-green companion' } },
-  zip: { name: { zh: 'ZIP · 漫画', en: 'ZIP · Comic' }, description: { zh: '机灵、调皮的多彩漫画小蚁', en: 'A clever, playful, colorful cartoon ant' } }
+  zip: { name: { zh: 'ZIP · 漫画', en: 'ZIP · Comic' }, description: { zh: '机灵、调皮的多彩漫画小蚁', en: 'A clever, playful, colorful cartoon ant' } },
+  nailong: { name: { zh: '奶龙 · 抽象', en: 'NAILONG · Meme' }, description: { zh: '戏多嘴欠、大肚腩超有张力的抽象黄胖子', en: 'A dramatic, belly-proud, absurdly expressive yellow companion' } }
 }
 const digest = (data) => createHash('sha256').update(data).digest('hex')
 const catalog = { format: 1, pets: [] }
